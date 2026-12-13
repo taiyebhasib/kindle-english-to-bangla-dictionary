@@ -39,6 +39,6 @@ Amazon Kindle এবং Jailbroken Kindle (KOReader)-এর জন্য তৈ�
   <summary><strong>Support via bKash (Bangladesh)</strong></summary>
   <br>
   <img src="https://img.shields.io/badge/bKash-Send%20Money-E2136E?style=for-the-badge" alt="bKash"/>
-  <p><strong>bKash (Personal):</strong> <code>01XXXXXXXXX</code></p>
+  <p><strong>bKash (Personal):</strong> <code>01521525899</code></p>
   <p><em>রেফারেন্সে চাইলে "Kindle Dict" লিখতে পারেন। ধন্যবাদ।</em></p>
 </details>
