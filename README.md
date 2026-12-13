@@ -29,3 +29,16 @@ Amazon Kindle এবং Jailbroken Kindle (KOReader)-এর জন্য তৈ�
 
 ## ক্রেডিট ও ওপেন-সোর্স তথ্য
 এই ডিকশনারিটি ওপেন-সোর্স ডেটা (Ridmik, MinhasKamal BengaliDictionary, Aparajeyo, Ankur ICT, Wiktionary এবং Princeton WordNet)-এর সমন্বয়ে তৈরি।
+
+---
+
+### Support This Project (ঐচ্ছিক)
+এই ডিকশনারিটি সম্পূর্ণ ফ্রি। প্রজেক্টটি আপনার কাজে লাগলে এবং ভবিষ্যৎ আপডেটের জন্য এক কাপ চা খাওয়াতে চাইলে নিচে ক্লিক করতে পারেন:
+
+<details>
+  <summary><strong>Support via bKash (Bangladesh)</strong></summary>
+  <br>
+  <img src="https://img.shields.io/badge/bKash-Send%20Money-E2136E?style=for-the-badge" alt="bKash"/>
+  <p><strong>bKash (Personal):</strong> <code>01XXXXXXXXX</code></p>
+  <p><em>রেফারেন্সে চাইলে "Kindle Dict" লিখতে পারেন। ধন্যবাদ।</em></p>
+</details>
